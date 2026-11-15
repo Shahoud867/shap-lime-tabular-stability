@@ -1,5 +1,7 @@
 """Evidence-map coding of the included studies (from the extraction records) and the counts used in the synthesis and gap."""
 import json, os, sys, collections
+import utils.transport
+import utils.session
 # src: N = explainer run-to-run sampling noise; R = retraining/resampling/seeds/folds; P = benign input perturbation;
 #      A = adversarial manipulation or attack; D = data condition varied (imbalance, correlation, background data, shift, compression); T = theory/bounds
 # ex: S = SHAP family, L = LIME family; pp: instance-level prediction-preserving filter; pe: prediction-side quantity related to explanation change
